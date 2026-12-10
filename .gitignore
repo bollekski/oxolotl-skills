@@ -1,0 +1,5 @@
+# Copies of oxolotl's skills that `oxo init` installs for agents working on this repo.
+.claude/skills/
+.agents/skills/
+node_modules/
+.notes/
