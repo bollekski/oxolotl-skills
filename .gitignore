@@ -3,3 +3,4 @@
 .agents/skills/
 node_modules/
 .notes/
+.companion/
